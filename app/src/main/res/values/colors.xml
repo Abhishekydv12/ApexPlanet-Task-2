@@ -1,5 +1,10 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <color name="black">#FF000000</color>
-    <color name="white">#FFFFFFFF</color>
+    <color name="primary">#273C75</color>
+    <color name="primary_dark">#1B2A55</color>
+    <color name="accent">#159B83</color>
+    <color name="background">#F4F6FC</color>
+    <color name="white">#FFFFFF</color>
+    <color name="text_dark">#273C75</color>
+    <color name="text_light">#64748B</color>
 </resources>
